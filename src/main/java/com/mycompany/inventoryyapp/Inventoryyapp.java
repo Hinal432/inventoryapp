@@ -12,8 +12,14 @@ public class Inventoryyapp {
 
     
 
+    public class InventoryTracker {
+
     public static void main(String[] args) {
         System.out.println("Inventory Tracker Started");
-    
+    }
+
+    public static void checkStockLevel(int stock) {
+        System.out.println("Current stock level: " + stock);
+    }
 }
 }
