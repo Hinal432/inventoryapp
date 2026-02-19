@@ -21,5 +21,13 @@ public class Inventoryyapp {
     public static void checkStockLevel(int stock) {
         System.out.println("Current stock level: " + stock);
     }
+    
+    public static void alertLowStock(int stock) {
+    if(stock < 10) {
+        System.out.println("Warning: Low Stock!");
+    } else {
+        System.out.println("Stock level is sufficient.");
+    }
+}
 }
 }
