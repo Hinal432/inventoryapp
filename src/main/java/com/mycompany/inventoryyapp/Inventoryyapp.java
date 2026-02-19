@@ -6,7 +6,7 @@ package com.mycompany.inventoryyapp;
 
 /**
  *
- * @author praxi
+ * @author praxi Hinal
  */
 public class Inventoryyapp {
 
